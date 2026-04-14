@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тести</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 20px auto; padding: 0 20px; }
+        .tests { margin-bottom: 20px; border-bottom: 1px solid #ccc; padding-bottom: 10px; }
+        h1 { color: #007acc; }
+        button { background: #007acc; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; }
+    </style>
+    <li><a href="index.html"></a></li>
+</head>
+<body>
+    <h1>Тест: Знання Visual Studio Code</h1>
+
+    <form id="quizForm">
+        <div class="tests">
+            <p><strong>1. Яка комбінація для відкриття Command Panele?</strong></p>
+            <input type="radio" id="q1a" name="q1" value="correct">
+            <label for="q1a">Ctrl + Shift + P</label><br>
+            <input type="radio" id="q1b" name="q1" value="wrong">
+            <label for="q1b">Ctrl + F</label><br>
+            <input type="radio" id="q1c" name="q1" value="wrong">
+            <label for="q1c">Alt + F4</label>
+        </div>
+
+        <div class="tests">
+            <p><strong>2. Як називається панель для роботи з Git?</strong></p>
+            <input type="radio" id="q2a" name="q2" value="wrong">
+            <label for="q2a">Debugger</label><br>
+            <input type="radio" id="q2b" name="q2" value="correct">
+            <label for="q2b">Source Control</label><br>
+            <input type="radio" id="q2c" name="q2" value="wrong">
+            <label for="q2c">Terminal</label>
+        </div>
+
+        <div class="tests">
+            <p><strong>3. В якому файлі зберігаються налаштування користувача?</strong></p>
+            <input type="radio" id="q3a" name="q3" value="wrong">
+            <label for="q3a">index.html</label><br>
+            <input type="radio" id="q3b" name="q3" value="correct">
+            <label for="q3b">settings.json</label><br>
+            <input type="radio" id="q3c" name="q3" value="wrong">
+            <label for="q3c">config.exe</label>
+        </div>
+
+        <div class="tests">
+            <p><strong>4. Що таке IntelliSense?</strong></p>
+            <input type="radio" id="q4a" name="q4" value="correct">
+            <label for="q4a">Інтелектуальні підказки коду</label><br>
+            <input type="radio" id="q4b" name="q4" value="wrong">
+            <label for="q4b">Антивірус для коду</label><br>
+            <input type="radio" id="q4c" name="q4" value="wrong">
+            <label for="q4c">Автоматичне збереження</label>
+        </div>
+
+        <div class="tests">
+            <p><strong>5. Де шукати нові теми та плагіни?</strong></p>
+            <input type="radio" id="q5a" name="q5" value="wrong">
+            <label for="q5a">У меню Help</label><br>
+            <input type="radio" id="q5b" name="q5" value="wrong">
+            <label for="q5b">У Терміналі</label><br>
+            <input type="radio" id="q5c" name="q5" value="correct">
+            <label for="q5c">У вкладці Extensions (Розширення)</label>
+        </div>
+
+        <div class="tests">
+            <p><strong>6. Яка панель дозволяє запускати системні команди?</strong></p>
+            <input type="radio" id="q6a" name="q6" value="correct">
+            <label for="q6a">Terminal</label><br>
+            <input type="radio" id="q6b" name="q6" value="wrong">
+            <label for="q6b">Status Bar</label><br>
+            <input type="radio" id="q6c" name="q6" value="wrong">
+            <label for="q6c">Side Bar</label>
+        </div>
+
+        <div class="tests">
+            <p><strong>7. Який урок є найбільш фізичним</strong></p>
+            <input type="radio" id="q7a" name="q7" value="correct">
+            <label for="q7a">Фізкультура</label><br>
+            <input type="radio" id="q7b" name="q7" value="wrong">
+            <label for="q7b">Власна справа</label><br>
+            <input type="radio" id="q7c" name="q7" value="wrong">
+            <label for="q7c">Виробниче</label>
+        </div>
+
+                <div class="tests">
+            <p><strong>8. Яка тварина може підняти найбільшу вагу</strong></p>
+            <input type="radio" id="q8a" name="q8" value="correct">
+            <label for="q8a">Африканський слон</label><br>
+            <input type="radio" id="q8b" name="q8" value="wrong">
+            <label for="q8b">Горила</label><br>
+            <input type="radio" id="q8c" name="q8" value="wrong">
+            <label for="q8c">Австралійський слон</label>
+        </div>
+
+                <div class="tests">
+            <p><strong>9. Яка тварина є найбільшою в світі</strong></p>
+            <input type="radio" id="q9a" name="q9" value="correct">
+            <label for="q9a">Синій кит</label><br>
+            <input type="radio" id="q9b" name="q9" value="wrong">
+            <label for="q9b">Китова акула</label><br>
+            <input type="radio" id="q9c" name="q9" value="wrong">
+            <label for="q9c">Кашалот</label>
+        </div>
+
+        <div class="tests">
+            <p><strong>10. Хто є найліпшим Фудболістом</strong></p>
+            <input type="radio" id="q10a" name="q10" value="correct">
+            <label for="q10a">Ліонель Мессі</label><br>
+            <input type="radio" id="q10b" name="q10" value="wrong">
+            <label for="q10b">Кристиано Роналдо</label><br>
+            <input type="radio" id="q10c" name="q10" value="wrong">
+            <label for="q10c">Кіліан Мбапе</label>
+        </div>
+
+        <div class="tests">
+            <p><strong>11. Хто є найбагатша людина в світі</strong></p>
+            <input type="radio" id="q11a" name="q11" value="correct">
+            <label for="q11a">Ілон Маск</label><br>
+            <input type="radio" id="q11b" name="q11" value="wrong">
+            <label for="q11b">Марк Цукерберг</label><br>
+            <input type="radio" id="q11c" name="q11" value="wrong">
+            <label for="q11c">Джефф Безос</label>
+        </div>
+
+        <div class="tests">
+            <p><strong>12. Яка програма є на йвідомішою в світі</strong></p>
+            <input type="radio" id="q12a" name="q12" value="correct">
+            <label for="q12a">TikTok</label><br>
+            <input type="radio" id="q12b" name="q12" value="wrong">
+            <label for="q12b">YouTube</label><br>
+            <input type="radio" id="q12c" name="q12" value="wrong">
+            <label for="q12c">Instagram</label>
+        </div>
+
+        <button type="button" onclick="checkResults()">Перевірити результат</button>
+    </form>
+
+    <p id="result"></p>
+
+    <script>
+        function checkResults() {
+            let score = 0;
+            const answers = document.querySelectorAll('input[type="radio"]:checked');
+            answers.forEach(answer => {
+                if (answer.value === "correct") score++;
+            });
+            document.getElementById('result').innerText = "Ваш результат: " + score + " з 6";
+        }
+    </script>
+</body>
+</html>
